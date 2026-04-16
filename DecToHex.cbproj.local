@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+  <Transactions>
+    <Transaction>2026.04.16 18:40:10.348,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026.04.16 18:40:10.505,=C:\Users\PC\Documents\Embarcadero\Studio\Projects\File1.c</Transaction>
+    <Transaction>2026.04.16 18:44:20.829,D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\DecToHexPCH1.h=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1PCH1.h</Transaction>
+    <Transaction>2026.04.16 18:44:20.839,D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\File1.c=C:\Users\PC\Documents\Embarcadero\Studio\Projects\File1.c</Transaction>
+    <Transaction>2026.04.16 18:44:20.839,D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\DecToHex.cbproj=C:\Users\PC\Documents\Embarcadero\Studio\Projects\Project1.cbproj</Transaction>
+    <Transaction>2026.04.16 18:44:31.476,D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\DecToHex.c=D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\File1.c</Transaction>
+    <Transaction>2026.04.16 18:44:33.504,D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\DecToHex.cbproj=D:\Projects\Programming\C\BDS\Console\Algorithms\DecToHex\DecToHex.cbproj</Transaction>
+  </Transactions>
+</BorlandProject>
